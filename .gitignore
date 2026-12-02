@@ -32,6 +32,11 @@ check.md
 *.zip
 *.bundle
 
+# internal material: kept local, never pushed
+ref-doc.md
+docs/plan.md
+docs/delivery-runbook.md
+
 # local AI-assistant tooling state (never part of the submission)
 .claude/
 
