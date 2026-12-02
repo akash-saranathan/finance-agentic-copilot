@@ -5,7 +5,7 @@ each customer request to a specialist worker (intake, account servicing, dispute
 product info, or human escalation). The workers use a custom MCP server for
 account data, and answers to policy questions are grounded in a policy library
 with citations. Every turn is guarded, traced and auditable.
-**Gemini is the only model provider. No Docker, no external database.**
+
 
 - **Multi-agent routing:** a supervisor plus five workers; disputes are drafted
   for a human to decide, never approved by the copilot.
